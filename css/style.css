@@ -87,7 +87,7 @@ body {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
-  max-height: 550px;
+  max-height: 700px;
 }
 
 .bpw-layout-fullscreen {
